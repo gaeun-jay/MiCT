@@ -4,6 +4,8 @@
 관리자가 문제(Markdown)를 올리고 학생이 로그인해 과제를 풀면, 일반 문제는 자동 채점,
 코드 문제는 Claude API로 평가합니다.
 
+<td align="center"><img src="./Web_Introduction.gif"/>
+
 ## 스택
 - 프론트엔드: 바닐라 HTML / CSS / JS (정적)
 - 인증·DB: Supabase (Auth + PostgreSQL + RLS)
